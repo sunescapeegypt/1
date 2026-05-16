@@ -5,18 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <title>Sun Escape Egypt | سياحة ورحلات عالمية</title>
-    <meta name="description" content="Sun Escape Egypt - أفضل وكالة سياحة ورحلات عالمية. اكتشف جمال مصر، البحر الأحمر، والرحلات الخارجية للصين وماليزيا. حجز فوري، أسعار تنافسية، ودعم متعدد اللغات.">
-    <meta name="keywords" content="سياحة مصر, رحلات الغردقة, رحلات الصين, ماليزيا سياحة, دهب سفاري, سياحة الإسكندرية, وكالة سفر, Sun Escape Egypt, Egypt Travel, China Tours, Hurghada Trips">
+    <title>Sun Escape Egypt | اكتشف مصر بطريقة مختلفة</title>
+    <meta name="description" content="Sun Escape Egypt - رحلات داخلية وخارجية بلمسة مصرية. اكتشف الإسكندرية، دهب، الغردقة، العين السخنة، الفيوم، الأقصر، سيناء، الصين وماليزيا.">
+    <meta name="keywords" content="سياحة مصر, رحلات الغردقة, دهب, العين السخنة, الإسكندرية, الفيوم, الأقصر, سيناء, العريش, رحلات الصين, رحلات ماليزيا, سفر دولي, Sun Escape Egypt">
     <meta name="author" content="Sun Escape Egypt">
     <meta name="robots" content="index, follow">
     
     <!-- Open Graph for Social Media -->
-    <meta property="og:title" content="Sun Escape Egypt | سياحة ورحلات عالمية">
-    <meta property="og:description" content="اكتشف العالم معنا. رحلات داخلية وخارجية بجودة عالية. احجز الآن!">
+    <meta property="og:title" content="Sun Escape Egypt | اكتشف مصر بطريقة مختلفة">
+    <meta property="og:description" content="Sun Escape Egypt تقدم رحلات داخلية وخارجية ممتعة وآمنة. اكتشف سواحل مصر، آثار الأقصر، وجولات الصين وماليزيا مع فريق متعدد اللغات.">
     <meta property="og:image" content="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314">
+    <meta property="og:image:alt" content="Sun Escape Egypt logo and travel adventure">
     <meta property="og:url" content="https://sunescape-egypt.github.io">
     <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sun Escape Egypt | اكتشف مصر بطريقة مختلفة">
+    <meta name="twitter:description" content="رحلات داخلية وخارجية، فنادق فاخرة، تأشيرات ونقل فاخر. عروض خاصة للمجموعات والطلبة.">
+    <meta name="twitter:image" content="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314">
+    <link rel="icon" href="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314" type="image/png">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -121,9 +127,32 @@
         .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 80px; }
         .hero-content { max-width: 900px; padding: 20px; z-index: 2; }
         .hero h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 20px; line-height: 1.2; text-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+        .hero-subtitle { color: #eee; font-size: 1.4rem; margin-bottom: 18px; line-height: 1.7; max-width: 780px; margin-left: auto; margin-right: auto; }
+        .hero-text { color: #ccc; font-size: 1.05rem; margin-bottom: 30px; line-height: 1.9; max-width: 820px; margin-left: auto; margin-right: auto; }
         .typing-text { color: var(--gold); font-size: 1.5rem; margin-bottom: 40px; min-height: 1.5em; display: inline-block; border-left: 3px solid var(--gold); padding-left: 10px; animation: blink 0.7s infinite; }
         [dir="rtl"] .typing-text { border-left: none; border-right: 3px solid var(--gold); padding-left: 0; padding-right: 10px; }
         @keyframes blink { 50% { border-color: transparent; } }
+
+        .payment-section { padding: 60px 0; background: rgba(255,255,255,0.02); }
+        .payment-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 30px; }
+        .payment-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 18px; padding: 25px; text-align: center; transition: 0.3s; }
+        .payment-card:hover { transform: translateY(-5px); border-color: var(--gold); background: rgba(212,175,55,0.08); }
+        .payment-card i { font-size: 2.5rem; color: var(--gold); margin-bottom: 18px; }
+        .payment-card h3 { color: #fff; margin-bottom: 12px; font-size: 1.2rem; }
+        .payment-card p { color: #ccc; line-height: 1.8; font-size: 0.95rem; }
+
+        .faq-section { padding: 60px 0; }
+        .faq-list { display: grid; gap: 15px; max-width: 900px; margin: 0 auto; }
+        .faq-item { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 18px; overflow: hidden; }
+        .faq-question {
+            width: 100%; background: transparent; border: none; color: #fff; text-align: right;
+            padding: 22px 25px; cursor: pointer; font-size: 1.05rem; display: flex; justify-content: space-between; align-items: center;
+        }
+        .faq-question:hover { background: rgba(255,255,255,0.08); }
+        .faq-question i { transition: transform 0.3s ease; color: var(--gold); }
+        .faq-item.open .faq-question i { transform: rotate(45deg); }
+        .faq-answer { max-height: 0; opacity: 0; overflow: hidden; padding: 0 25px; color: #ccc; line-height: 1.8; transition: max-height 0.35s ease, opacity 0.35s ease, padding 0.35s ease; }
+        .faq-item.open .faq-answer { max-height: 500px; opacity: 1; padding: 15px 25px 22px; }
 
         /* --- WHY CHOOSE US SECTION --- */
         .why-us { padding: 60px 0; background: rgba(255,255,255,0.02); }
@@ -227,6 +256,7 @@
                     <li><a href="#home" class="nav-link" data-i18n="nav_home">الرئيسية</a></li>
                     <li><a href="#about" class="nav-link" data-i18n="nav_about">من نحن</a></li>
                     <li><a href="#tours" class="nav-link" data-i18n="nav_tours">الرحلات</a></li>
+                    <li><a href="#faq" class="nav-link" data-i18n="nav_faq">الأسئلة الشائعة</a></li>
                     <li><a href="#hurghada" class="nav-link" data-i18n="nav_hurghada">الغردقة</a></li>
                 </ul>
             </nav>
@@ -236,7 +266,9 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-content">
-            <h1 data-i18n="hero_title">سياحة ورحلات عالمية</h1>
+            <h1 data-i18n="hero_title">Sun Escape Egypt</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">أينما كنت في مصر أو العالم، نأخذك في رحلة لا تُنسى.</p>
+            <p class="hero-text" data-i18n="hero_description">اكتشف سحر البحر المتوسط في الإسكندرية والعريش، واستمتع بشواطئ البحر الأحمر في الغردقة ودهب والعين السخنة، وتسلق جبال سيناء المهيبة، ثم انطلق معنا إلى أسواق الصين وغابات ماليزيا. نحن بوابتك لمغامرة عالمية بلمسة مصرية أصيلة.</p>
             <div>
                 <span class="typing-text" id="typing-text"></span>
             </div>
@@ -245,8 +277,26 @@
         </div>
     </section>
 
+    <!-- About Section -->
+    <section class="about-us" id="about">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:30px; font-size:2.8rem; color:#fff;" data-i18n="about_title">Sun Escape Egypt</h2>
+            <p style="font-size:1.05rem; color:#ddd; max-width:900px; margin:0 auto 20px; text-align:center;" data-i18n="about_intro">Sun Escape Egypt ليست مجرد شركة رحلات، بل هي تجربة حياة. تأسسنا لتقديم أعلى مستويات الجودة في تنظيم الرحلات الداخلية والخارجية.</p>
+            <div style="max-width:1000px; margin:0 auto; display:grid; gap:20px;">
+                <div style="background:rgba(255,255,255,0.05); padding:25px; border-radius:20px; border:1px solid rgba(255,255,255,0.12);">
+                    <h3 style="color:var(--gold); margin-bottom:15px;" data-i18n="about_domestic_title">داخل مصر</h3>
+                    <p style="color:#ccc; line-height:1.9;" data-i18n="about_domestic_desc">نغطي أروع الوجهات المصرية من الإسكندرية الساحرة إلى الفيوم الهادئة، ومن الغردقة ودهب والعين السخنة إلى شواطئ العريش على البحر المتوسط، ومن وادي الملوك في الأقصر إلى جبال سيناء المقدسة.</p>
+                </div>
+                <div style="background:rgba(255,255,255,0.05); padding:25px; border-radius:20px; border:1px solid rgba(255,255,255,0.12);">
+                    <h3 style="color:var(--gold); margin-bottom:15px;" data-i18n="about_international_title">خارج مصر</h3>
+                    <p style="color:#ccc; line-height:1.9;" data-i18n="about_international_desc">ننظم رحلات ثقافية وترفيهية إلى الصين (سور الصين العظيم، المدينة المحرمة، وشنغهاي) وماليزيا (كوالالمبور، جزر لنكاوي، مرتفعات كاميرون). فريقنا متعدد اللغات يضمن لك رحلة آمنة وممتعة بأسعار تنافسية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- New Section: Why Choose Us (More Content) -->
-    <section class="why-us" id="about">
+    <section class="why-us">
         <div class="container">
             <div class="why-grid">
                 <div class="why-box">
@@ -328,7 +378,7 @@
 
             <!-- Alexandria -->
             <div class="card">
-                <div class="card-img"><img src="https://images.unsplash.com/photo-1569084758237-b43f6ab2e1d5?q=80&w=800" alt="Alexandria Stanley Bridge" loading="lazy"></div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1505236732428-388cfca22a3b?q=80&w=800" alt="Alexandria Stanley Bridge at night" loading="lazy"></div>
                 <div class="card-body">
                     <h3 class="card-title" data-i18n="alex_title">الإسكندرية (عروس البحر)</h3>
                     <p class="card-desc" data-i18n="alex_desc_long">تنفس هواء البحر المتوسط. جولة شاملة تشمل زيارة قلعة قايتباي التاريخية، والمشى على الكورنيخ العريق، والاستمتاع بجمال جسر ستانلي ليلاً بإضائته الساحرة.</p>
@@ -368,15 +418,94 @@
         </div>
     </section>
 
+    <!-- Payment Methods -->
+    <section class="payment-section">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:20px; font-size:2.5rem; color:#fff;" data-i18n="payment_title">طرق الدفع</h2>
+            <p style="text-align:center; color:#ccc; max-width:900px; margin:0 auto 30px;" data-i18n="payment_description">ادفع بأمان وسهولة عبر فودافون كاش، انستا باي أو حوالة بنكية. اختر طريقة الدفع المناسبة لك واستعد لرحلتك الفاخرة مع ضمان تأكيد الحجز.</p>
+            <div class="payment-grid">
+                <div class="payment-card">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3 data-i18n="vodafone_title">فودافون كاش</h3>
+                    <p data-i18n="vodafone_number">رقم المحفظة: 01012345678</p>
+                    <p data-i18n="vodafone_beneficiary">اسم المستفيد: Sun Escape Egypt</p>
+                </div>
+                <div class="payment-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3 data-i18n="instapay_title">انستا باي</h3>
+                    <p data-i18n="instapay_code">رمز المحفظة: 0123456789</p>
+                    <p data-i18n="instapay_beneficiary">Sun Escape Egypt</p>
+                </div>
+                <div class="payment-card">
+                    <i class="fas fa-university"></i>
+                    <h3 data-i18n="bank_title">الحساب البنكي</h3>
+                    <p data-i18n="bank_name">البنك: الأهلي المصري</p>
+                    <p data-i18n="bank_account">رقم الحساب: 12345678901234</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 style="text-align:center; margin-bottom:30px; font-size:2.5rem; color:#fff;" data-i18n="faq_title">الأسئلة الشائعة</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span data-i18n="faq_q_honeymoon">س: هل توفرون رحلات شهر العسل؟</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer" data-i18n="faq_a_honeymoon">ج: نعم، لدينا باقات خاصة لشهر العسل في دهب، الغردقة، ماليزيا، وجزر المالديف (حسب الطلب) مع خيارات إقامة رومانسية وخدمات VIP.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span data-i18n="faq_q_china_malaysia">س: كيف أحجز رحلة إلى الصين أو ماليزيا؟</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer" data-i18n="faq_a_china_malaysia">ج: تواصل معنا على الواتساب وسنرسل لك برنامجاً مفصلاً، عقداً واضحاً، وقائمة بالأوراق المطلوبة للتأشيرة وخدمة الدعم قبل السفر.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span data-i18n="faq_q_groups">س: هل توجد خصومات للمجموعات؟</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer" data-i18n="faq_a_groups">ج: نعم، خصم 10% للمجموعات التي تزيد عن 5 أشخاص، و15% للجامعات والمدارس والطلبة، مع تنظيم برامج خاصة للعائلات والمجموعات.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span data-i18n="faq_q_sinai">س: هل رحلات سيناء آمنة؟</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer" data-i18n="faq_a_sinai">ج: نتعامل فقط مع المناطق الآمنة والمفتوحة للسياحة (شرم الشيخ، دهب، سانت كاترين، النويبع) ونواكب تعليمات وزارة السياحة لضمان سلامتك.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        <span data-i18n="faq_q_cancellation">س: ماذا لو ألغيت رحلة دولية؟</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer" data-i18n="faq_a_cancellation">ج: سياسة الإلغاء تختلف حسب شركة الطيران والفنادق. نقدم إلغاء مجانياً قبل 30 يوماً (ما عدا تذاكر الطيران)، ويمكننا مساعدتك في إعادة جدولة الرحلة.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer>
         <div class="container">
             <img src="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314" 
                  alt="Sun Escape Egypt Logo" class="footer-logo">
             <p style="color: #fff; margin-bottom: 15px;">WhatsApp: 01229017566</p>
-            <div style="font-size: 0.8rem; opacity: 0.5; color: #ccc;">&copy; 2024 Sun Escape Egypt. All Rights Reserved.</p>
+            <div style="font-size: 0.8rem; opacity: 0.5; color: #ccc;">&copy; 2024 Sun Escape Egypt. All Rights Reserved.</div>
         </div>
     </footer>
+
+    <!-- Hidden SEO Content -->
+    <section aria-hidden="true" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap;">
+        اكتشف أفضل رحلات مصر: الغردقة، دهب، العين السخنة، العريش، سيناء، الإسكندرية، الفيوم، الأقصر.
+        رحلات سياحية دولية من مصر إلى الصين وماليزيا. برامج ثقافية، تسوق، ومغامرات طبيعية مع مرشدين ناطقين بالعربية.
+        شركة Sun Escape Egypt – رحلات داخلية وخارجية، تأشيرات، فنادق، ونقل فاخر. عروض خاصة للطلبة والعائلات.
+    </section>
 
     <!-- Advanced WhatsApp Widget -->
     <div class="wa-widget">
@@ -423,7 +552,9 @@
         const translations = {
             ar: {
                 nav_home: "الرئيسية", nav_about: "من نحن", nav_tours: "الرحلات", nav_hurghada: "الغردقة",
-                hero_title: "سياحة ورحلات عالمية",
+                hero_title: "Sun Escape Egypt",
+                hero_subtitle: "أينما كنت في مصر أو العالم، نأخذك في رحلة لا تُنسى.",
+                hero_description: "اكتشف سحر البحر المتوسط في الإسكندرية والعريش، واستمتع بشواطئ البحر الأحمر في الغردقة ودهب والعين السخنة، وتسلق جبال سيناء المهيبة، ثم انطلق معنا إلى أسواق الصين وغابات ماليزيا. نحن بوابتك لمغامرة عالمية بلمسة مصرية أصيلة.",
                 cta_book: "احجز رحلتك الآن",
                 section_tours: "استكشف باقاتنا المميزة",
                 hurghada_title: "🔥 رحلات البحر الأحمر – الغردقة 🔥",
@@ -449,11 +580,42 @@
                 why_global: "وجهات عالمية", why_global_desc: "نغطي أجمل وجهات مصر والعالم.",
                 why_prices: "أسعار تنافسية", why_prices_desc: "نقدم أفضل العروض والأسعار.",
                 why_support: "دعم متعدد اللغات", why_support_desc: "فريقنا يتحدث لغتك.",
-                why_luxury: "خدمة VIP", why_luxury_desc: "اهتمام بالتفاصيل الصغيرة."
+                why_luxury: "خدمة VIP", why_luxury_desc: "اهتمام بالتفاصيل الصغيرة.",
+                nav_faq: "الأسئلة الشائعة",
+                about_title: "Sun Escape Egypt",
+                about_intro: "Sun Escape Egypt ليست مجرد شركة رحلات، بل هي تجربة حياة. تأسسنا لتقديم أعلى مستويات الجودة في تنظيم الرحلات الداخلية والخارجية.",
+                about_domestic_title: "داخل مصر",
+                about_domestic_desc: "نغطي أروع الوجهات المصرية من الإسكندرية الساحرة إلى الفيوم الهادئة، ومن الغردقة ودهب والعين السخنة إلى شواطئ العريش على البحر المتوسط، ومن وادي الملوك في الأقصر إلى جبال سيناء المقدسة.",
+                about_international_title: "خارج مصر",
+                about_international_desc: "ننظم رحلات ثقافية وترفيهية إلى الصين (سور الصين العظيم، المدينة المحرمة، وشنغهاي) وماليزيا (كوالالمبور، جزر لنكاوي، مرتفعات كاميرون). فريقنا متعدد اللغات يضمن لك رحلة آمنة وممتعة بأسعار تنافسية.",
+                payment_title: "طرق الدفع",
+                payment_description: "ادفع بأمان وسهولة عبر فودافون كاش، انستا باي أو حوالة بنكية. اختر طريقة الدفع المناسبة لك واستعد لرحلتك الفاخرة مع ضمان تأكيد الحجز.",
+                vodafone_title: "فودافون كاش",
+                vodafone_number: "رقم المحفظة: 01012345678",
+                vodafone_beneficiary: "اسم المستفيد: Sun Escape Egypt",
+                instapay_title: "انستا باي",
+                instapay_code: "رمز المحفظة: 0123456789",
+                instapay_beneficiary: "Sun Escape Egypt",
+                bank_title: "الحساب البنكي",
+                bank_name: "البنك: الأهلي المصري",
+                bank_account: "رقم الحساب: 12345678901234",
+                faq_title: "الأسئلة الشائعة",
+                faq_q_honeymoon: "س: هل توفرون رحلات شهر العسل؟",
+                faq_a_honeymoon: "ج: نعم، لدينا باقات خاصة لشهر العسل في دهب، الغردقة، ماليزيا، وجزر المالديف (حسب الطلب) مع خيارات إقامة رومانسية وخدمات VIP.",
+                faq_q_china_malaysia: "س: كيف أحجز رحلة إلى الصين أو ماليزيا؟",
+                faq_a_china_malaysia: "ج: تواصل معنا على الواتساب وسنرسل لك برنامجاً مفصلاً، عقداً واضحاً، وقائمة بالأوراق المطلوبة للتأشيرة وخدمة الدعم قبل السفر.",
+                faq_q_groups: "س: هل توجد خصومات للمجموعات؟",
+                faq_a_groups: "ج: نعم، خصم 10% للمجموعات التي تزيد عن 5 أشخاص، و15% للجامعات والمدارس والطلبة، مع تنظيم برامج خاصة للعائلات والمجموعات.",
+                faq_q_sinai: "س: هل رحلات سيناء آمنة؟",
+                faq_a_sinai: "ج: نتعامل فقط مع المناطق الآمنة والمفتوحة للسياحة (شرم الشيخ، دهب، سانت كاترين، النويبع) ونواكب تعليمات وزارة السياحة لضمان سلامتك.",
+                faq_q_cancellation: "س: ماذا لو ألغيت رحلة دولية؟",
+                faq_a_cancellation: "ج: سياسة الإلغاء تختلف حسب شركة الطيران والفنادق. نقدم إلغاء مجانياً قبل 30 يوماً (ما عدا تذاكر الطيران)، ويمكننا مساعدتك في إعادة جدولة الرحلة."
             },
             en: {
                 nav_home: "Home", nav_about: "About", nav_tours: "Tours", nav_hurghada: "Hurghada",
-                hero_title: "World Tourism & Trips",
+                hero_title: "Sun Escape Egypt",
+                hero_subtitle: "Sun Escape Egypt – unforgettable trips along Alexandria beaches, Fayoum deserts, and Luxor heritage.",
+                hero_description: "We take you on a journey where history meets fun, sea meets desert. Wherever you are in Egypt or the world, we deliver an unforgettable adventure.",
                 cta_book: "Book Your Trip Now",
                 section_tours: "Discover Our Premium Packages",
                 hurghada_title: "🔥 Red Sea Trips – Hurghada 🔥",
@@ -479,11 +641,42 @@
                 why_global: "Global Destinations", why_global_desc: "Covering the best of Egypt and the world.",
                 why_prices: "Competitive Prices", why_prices_desc: "Best offers and prices guaranteed.",
                 why_support: "Multi-language Support", why_support_desc: "Our team speaks your language.",
-                why_luxury: "VIP Service", why_luxury_desc: "Attention to every detail."
+                why_luxury: "VIP Service", why_luxury_desc: "Attention to every detail.",
+                nav_faq: "FAQ",
+                about_title: "Sun Escape Egypt",
+                about_intro: "Sun Escape Egypt is more than a travel company, it is a life experience. We were founded to deliver the highest quality in organizing domestic and international trips.",
+                about_domestic_title: "Within Egypt",
+                about_domestic_desc: "We cover Egypt’s finest destinations from charming Alexandria to peaceful Fayoum, from Hurghada, Dahab and Ain Sokhna to the beaches of Al-Arish on the Mediterranean, and from the Valley of the Kings in Luxor to the sacred mountains of Sinai.",
+                about_international_title: "Outside Egypt",
+                about_international_desc: "We organize cultural and leisure trips to China (Great Wall, Forbidden City, Shanghai) and Malaysia (Kuala Lumpur, Langkawi Islands, Cameron Highlands). Our multilingual team ensures a safe and enjoyable journey at competitive prices.",
+                payment_title: "Payment Methods",
+                payment_description: "Pay securely and easily via Vodafone Cash, InstaPay, or bank transfer. Choose the right payment method and get ready for your luxury trip with booking confirmation guaranteed.",
+                vodafone_title: "Vodafone Cash",
+                vodafone_number: "Wallet number: 01012345678",
+                vodafone_beneficiary: "Beneficiary: Sun Escape Egypt",
+                instapay_title: "InstaPay",
+                instapay_code: "Wallet code: 0123456789",
+                instapay_beneficiary: "Sun Escape Egypt",
+                bank_title: "Bank Transfer",
+                bank_name: "Bank: National Bank of Egypt",
+                bank_account: "Account number: 12345678901234",
+                faq_title: "Frequently Asked Questions",
+                faq_q_honeymoon: "Q: Do you offer honeymoon trips?",
+                faq_a_honeymoon: "A: Yes, we offer special honeymoon packages in Dahab, Hurghada, Malaysia, and the Maldives (on request) with romantic accommodation and VIP services.",
+                faq_q_china_malaysia: "Q: How do I book a trip to China or Malaysia?",
+                faq_a_china_malaysia: "A: Contact us on WhatsApp and we will send you a detailed itinerary, clear contract, and a list of visa documents along with pre-travel support.",
+                faq_q_groups: "Q: Are there discounts for groups?",
+                faq_a_groups: "A: Yes, 10% discount for groups over 5 people, and 15% for universities and schools, with special programs for families and groups.",
+                faq_q_sinai: "Q: Are Sinai trips safe?",
+                faq_a_sinai: "A: We operate only in tourism-safe areas (Sharm El Sheikh, Dahab, St. Catherine, Nuweiba) and follow Ministry of Tourism guidelines for your safety.",
+                faq_q_cancellation: "Q: What if I cancel an international trip?",
+                faq_a_cancellation: "A: Cancellation policy varies by airline and hotels. We offer free cancellation up to 30 days before departure (excluding flights), and can help you reschedule your trip."
             },
             fr: {
                 nav_home: "Accueil", nav_about: "À propos", nav_tours: "Circuits", nav_hurghada: "Hurghada",
-                hero_title: "Tourisme Mondial",
+                hero_title: "Sun Escape Egypt",
+                hero_subtitle: "Sun Escape Egypt – voyages inoubliables entre les plages d'Alexandrie, les déserts du Fayoum et les trésors de Louxor.",
+                hero_description: "Nous vous emmenons dans un voyage où l'histoire rencontre le plaisir, et où la mer rencontre le désert. Où que vous soyez, préparez-vous à une aventure inoubliable.",
                 cta_book: "Réservez maintenant",
                 section_tours: "Découvrez nos forfaits",
                 hurghada_title: "🔥 Mer Rouge – Hurghada 🔥",
@@ -509,11 +702,42 @@
                 why_global: "Destinations Mondiales", why_global_desc: "Le meilleur de l'Égypte et du monde.",
                 why_prices: "Prix Compétitifs", why_prices_desc: "Meilleures offres garanties.",
                 why_support: "Support Multilingue", why_support_desc: "Notre équipe parle votre langue.",
-                why_luxury: "Service VIP", why_luxury_desc: "Attention aux détails."
+                why_luxury: "Service VIP", why_luxury_desc: "Attention aux détails.",
+                nav_faq: "FAQ",
+                about_title: "Sun Escape Egypt",
+                about_intro: "Sun Escape Egypt n'est pas seulement une agence de voyage, c'est une expérience de vie. Nous avons été créés pour offrir la plus haute qualité dans l'organisation de voyages nationaux et internationaux.",
+                about_domestic_title: "En Egypte",
+                about_domestic_desc: "Nous couvrons les meilleures destinations égyptiennes, d'Alexandrie charmante au Fayoum paisible, d'Hurghada, Dahab et Ain Sokhna aux plages d'Al-Arich sur la Méditerranée, et de la Vallée des Rois à Louxor aux montagnes sacrées du Sinaï.",
+                about_international_title: "À l'étranger",
+                about_international_desc: "Nous organisons des voyages culturels et de loisirs en Chine (Grande Muraille, Cité Interdite, Shanghai) et en Malaisie (Kuala Lumpur, îles de Langkawi, Cameron Highlands). Notre équipe multilingue garantit un voyage sûr et agréable à des prix compétitifs.",
+                payment_title: "Méthodes de paiement",
+                payment_description: "Payez en toute sécurité et facilement via Vodafone Cash, InstaPay ou virement bancaire. Choisissez la méthode adaptée et préparez-vous pour votre voyage de luxe avec confirmation de réservation garantie.",
+                vodafone_title: "Vodafone Cash",
+                vodafone_number: "Numéro de portefeuille: 01012345678",
+                vodafone_beneficiary: "Bénéficiaire: Sun Escape Egypt",
+                instapay_title: "InstaPay",
+                instapay_code: "Code du portefeuille: 0123456789",
+                instapay_beneficiary: "Sun Escape Egypt",
+                bank_title: "Virement bancaire",
+                bank_name: "Banque: Banque Nationale d'Egypte",
+                bank_account: "Numéro de compte: 12345678901234",
+                faq_title: "Questions Fréquentes",
+                faq_q_honeymoon: "Q: Proposez-vous des voyages de noces?",
+                faq_a_honeymoon: "R: Oui, nous avons des formules spéciales pour les lunes de miel à Dahab, Hurghada, en Malaisie et aux Maldives (sur demande) avec hébergement romantique et services VIP.",
+                faq_q_china_malaysia: "Q: Comment réserver un voyage en Chine ou en Malaisie?",
+                faq_a_china_malaysia: "R: Contactez-nous sur WhatsApp et nous vous enverrons un programme détaillé, un contrat clair et la liste des documents nécessaires pour le visa.",
+                faq_q_groups: "Q: Y a-t-il des réductions pour les groupes?",
+                faq_a_groups: "R: Oui, 10% de réduction pour les groupes de plus de 5 personnes, et 15% pour les universités et les écoles, avec des programmes spéciaux pour les familles et les groupes.",
+                faq_q_sinai: "Q: Les voyages dans le Sinaï sont-ils sûrs?",
+                faq_a_sinai: "R: Nous opérons uniquement dans des zones touristiques sûres (Sharm El Sheikh, Dahab, Sainte-Catherine, Nuweiba) et respectons les directives du ministère du tourisme pour votre sécurité.",
+                faq_q_cancellation: "Q: Et si j'annule un voyage international?",
+                faq_a_cancellation: "R: La politique d'annulation dépend des compagnies aériennes et des hôtels. Nous offrons une annulation gratuite jusqu'à 30 jours avant le départ (hors vols), et pouvons vous aider à reprogrammer votre voyage."
             },
             de: {
                 nav_home: "Startseite", nav_about: "Über uns", nav_tours: "Touren", nav_hurghada: "Hurghada",
-                hero_title: "Weltweiter Tourismus",
+                hero_title: "Sun Escape Egypt",
+                hero_subtitle: "Sun Escape Egypt – unvergessliche Reisen zwischen Stränden, Wüsten und historischen Schätzen.",
+                hero_description: "Wir nehmen Sie mit auf eine Reise, in der Geschichte auf Spaß trifft und das Meer auf die Wüste. Wo immer Sie sind، bereiten Sie sich auf ein unvergessliches Abenteuer vor.",
                 cta_book: "Jetzt buchen",
                 section_tours: "Entdecken Sie unsere Pakete",
                 hurghada_title: "🔥 Rotes Meer – Hurghada 🔥",
@@ -539,7 +763,36 @@
                 why_global: "Globale Ziele", why_global_desc: "Das Beste aus Ägypten und der Welt.",
                 why_prices: "Wettbewerbsfähige Preise", why_prices_desc: "Beste Angebote garantiert.",
                 why_support: "Mehrsprachiger Support", why_support_desc: "Unser Team spricht Ihre Sprache.",
-                why_luxury: "VIP-Service", why_luxury_desc: "Aufmerksamkeit für Details."
+                why_luxury: "VIP-Service", why_luxury_desc: "Aufmerksamkeit für Details.",
+                nav_faq: "FAQ",
+                about_title: "Sun Escape Egypt",
+                about_intro: "Sun Escape Egypt ist mehr als ein Reiseunternehmen, es ist ein Lebenserlebnis. Wir wurden gegründet, um höchste Qualität bei der Organisation von Inlands- und Auslandsreisen zu bieten.",
+                about_domestic_title: "In Ägypten",
+                about_domestic_desc: "Wir decken die schönsten Reiseziele Ägyptens ab, von charmantem Alexandria bis zum ruhigen Fayoum, von Hurghada, Dahab und Ain Sokhna bis zu den Stränden von Al-Arish am Mittelmeer sowie vom Tal der Könige in Luxor bis zu den heiligen Bergen des Sinai.",
+                about_international_title: "Außerhalb Ägyptens",
+                about_international_desc: "Wir organisieren kulturelle und Freizeitreisen nach China (Große Mauer, Verbotene Stadt, Shanghai) und Malaysia (Kuala Lumpur, Langkawi-Inseln, Cameron Highlands). Unser mehrsprachiges Team sorgt für eine sichere und angenehme Reise zu wettbewerbsfähigen Preisen.",
+                payment_title: "Zahlungsmethoden",
+                payment_description: "Bezahlen Sie sicher und einfach über Vodafone Cash, InstaPay oder Banküberweisung. Wählen Sie die passende Zahlungsmethode und bereiten Sie sich auf Ihre Luxusreise mit Buchungsbestätigung vor.",
+                vodafone_title: "Vodafone Cash",
+                vodafone_number: "Brieftaschennummer: 01012345678",
+                vodafone_beneficiary: "Begünstigter: Sun Escape Egypt",
+                instapay_title: "InstaPay",
+                instapay_code: "Brieftaschengeld-Code: 0123456789",
+                instapay_beneficiary: "Sun Escape Egypt",
+                bank_title: "Banküberweisung",
+                bank_name: "Bank: National Bank of Egypt",
+                bank_account: "Kontonummer: 12345678901234",
+                faq_title: "Häufig gestellte Fragen",
+                faq_q_honeymoon: "F: Bieten Sie Flitterwochen-Reisen an?",
+                faq_a_honeymoon: "A: Ja, wir bieten spezielle Flitterwochenpakete in Dahab, Hurghada, Malaysia und den Malediven (auf Anfrage) mit romantischer Unterkunft und VIP-Service.",
+                faq_q_china_malaysia: "F: Wie buche ich eine Reise nach China oder Malaysia?",
+                faq_a_china_malaysia: "A: Kontaktieren Sie uns per WhatsApp, und wir senden Ihnen einen detaillierten Reiseplan, einen klaren Vertrag und eine Liste der Visadokumente.",
+                faq_q_groups: "F: Gibt es Rabatte für Gruppen?",
+                faq_a_groups: "A: Ja, 10% Rabatt für Gruppen ab 5 Personen und 15% für Universitäten und Schulen, mit speziellen Programmen für Familien und Gruppen.",
+                faq_q_sinai: "F: Sind Sinai-Reisen sicher?",
+                faq_a_sinai: "A: Wir sind nur in tourismussicheren Gebieten tätig (Sharm El-Sheikh, Dahab, St. Katharina, Nuweiba) und befolgen die Richtlinien des Tourismusministeriums für Ihre Sicherheit.",
+                faq_q_cancellation: "F: Was passiert, wenn ich eine internationale Reise storniere?",
+                faq_a_cancellation: "A: Die Stornierungsbedingungen variieren je nach Fluggesellschaft und Hotels. Wir bieten kostenlose Stornierung bis 30 Tage vor Abreise (ohne Flüge) und helfen Ihnen bei der Umbuchung."
             }
         };
 
@@ -591,11 +844,21 @@
         }
         document.addEventListener('click', (e) => { if (!document.querySelector('.wa-widget').contains(e.target)) document.getElementById('waMenu').classList.remove('show'); });
 
+        function initFaq() {
+            document.querySelectorAll('.faq-question').forEach(button => {
+                button.addEventListener('click', () => {
+                    const item = button.closest('.faq-item');
+                    item.classList.toggle('open');
+                });
+            });
+        }
+
         // --- INIT ---
         document.addEventListener('DOMContentLoaded', () => {
             const userLang = navigator.language || navigator.userLanguage;
             const startLang = userLang.startsWith('ar') ? 'ar' : (userLang.startsWith('fr') ? 'fr' : (userLang.startsWith('de') ? 'de' : 'en'));
             setLanguage(startLang);
+            initFaq();
         });
     </script>
 </body>

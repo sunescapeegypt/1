@@ -3,10 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sun Escape Egypt - سياحات ورحلات عالمية (الغردقة، الصين، ماليزيا، دهب). حجز فوري وخدمة VIP.">
-    <meta name="keywords" content="Hurghada Trips, China Tours, Malaysia Travel, Dahab Safari, Alexandria Tourism, Wadi El Rayan">
-    <title>Sun Escape Egypt | سياحات ورحلات عالمية</title>
     
+    <!-- SEO Meta Tags -->
+    <title>Sun Escape Egypt | سياحة ورحلات عالمية</title>
+    <meta name="description" content="Sun Escape Egypt - أفضل وكالة سياحة ورحلات عالمية. اكتشف جمال مصر، البحر الأحمر، والرحلات الخارجية للصين وماليزيا. حجز فوري، أسعار تنافسية، ودعم متعدد اللغات.">
+    <meta name="keywords" content="سياحة مصر, رحلات الغردقة, رحلات الصين, ماليزيا سياحة, دهب سفاري, سياحة الإسكندرية, وكالة سفر, Sun Escape Egypt, Egypt Travel, China Tours, Hurghada Trips">
+    <meta name="author" content="Sun Escape Egypt">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Sun Escape Egypt | سياحة ورحلات عالمية">
+    <meta property="og:description" content="اكتشف العالم معنا. رحلات داخلية وخارجية بجودة عالية. احجز الآن!">
+    <meta property="og:image" content="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314">
+    <meta property="og:url" content="https://sunescape-egypt.github.io">
+    <meta property="og:type" content="website">
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +25,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        /* --- VARIABLES --- */
+        /* --- VARIABLES & THEME --- */
         :root {
             --gold: #D4AF37;
             --bg-dark: #0f172a;
@@ -22,6 +33,7 @@
             --text-light: #ffffff;
             --whatsapp: #25D366;
             --border-glass: rgba(255, 255, 255, 0.15);
+            --card-hover: rgba(212, 175, 55, 0.1);
         }
 
         /* --- RESET --- */
@@ -33,6 +45,7 @@
             font-family: 'Cairo', sans-serif;
             overflow-x: hidden;
             transition: font-family 0.3s;
+            line-height: 1.6;
         }
         body.lang-latin { font-family: 'Poppins', sans-serif; }
         a { text-decoration: none; color: inherit; transition: 0.3s; }
@@ -62,7 +75,21 @@
         }
         .lang-btn:hover, .lang-btn.active { background: var(--gold); color: #000; }
 
-        /* --- HERO SECTION (UPDATED IMAGES) --- */
+        /* --- NAVBAR --- */
+        header { position: fixed; width: 100%; top: 0; z-index: 1000; padding: 10px 0; background: var(--bg-glass); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-glass); }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        
+        /* Logo Styling */
+        .logo-img { height: 60px; width: auto; transition: 0.3s; }
+        .logo-img:hover { transform: scale(1.05); }
+
+        .nav-menu { display: flex; gap: 30px; }
+        .nav-link { font-weight: 600; color: #fff; position: relative; font-size: 1.1rem; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 0; background: var(--gold); transition: 0.3s; }
+        [dir="rtl"] .nav-link::after { left: auto; right: 0; }
+        .nav-link:hover::after { width: 100%; }
+
+        /* --- HERO SECTION --- */
         .bg-slider { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; z-index: -2; overflow: hidden; }
         .slide {
             position: absolute; top: 0; left: 0; width: 100%; height: 100%;
@@ -88,18 +115,7 @@
             100% { opacity: 0; }
         }
 
-        .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: radial-gradient(circle, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.85) 100%); z-index: -1; }
-
-        /* --- NAVBAR --- */
-        header { position: fixed; width: 100%; top: 0; z-index: 1000; padding: 15px 0; background: var(--bg-glass); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-glass); }
-        nav { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-size: 1.8rem; font-weight: 800; color: #fff; display: flex; align-items: center; gap: 5px; font-family: 'Cairo', serif; }
-        .logo span { color: var(--gold); }
-        .nav-menu { display: flex; gap: 30px; }
-        .nav-link { font-weight: 600; color: #fff; position: relative; }
-        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 0; background: var(--gold); transition: 0.3s; }
-        [dir="rtl"] .nav-link::after { left: auto; right: 0; }
-        .nav-link:hover::after { width: 100%; }
+        .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.85) 100%); z-index: -1; }
 
         /* --- HERO CONTENT --- */
         .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 80px; }
@@ -109,23 +125,33 @@
         [dir="rtl"] .typing-text { border-left: none; border-right: 3px solid var(--gold); padding-left: 0; padding-right: 10px; }
         @keyframes blink { 50% { border-color: transparent; } }
 
+        /* --- WHY CHOOSE US SECTION --- */
+        .why-us { padding: 60px 0; background: rgba(255,255,255,0.02); }
+        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center; }
+        .why-box { padding: 30px; border: 1px solid rgba(255,255,255,0.05); border-radius: 15px; transition: 0.3s; }
+        .why-box:hover { background: rgba(255,255,255,0.05); border-color: var(--gold); transform: translateY(-5px); }
+        .why-icon { font-size: 3rem; color: var(--gold); margin-bottom: 20px; }
+        .why-title { font-size: 1.2rem; margin-bottom: 10px; color: #fff; }
+        .why-desc { color: #aaa; font-size: 0.9rem; }
+
         /* --- CARDS & GRID --- */
-        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 40px 0; }
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; padding: 40px 0; }
         .card { background: rgba(255,255,255,0.05); border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); transition: 0.4s; position: relative; display: flex; flex-direction: column; height: 100%; }
-        .card:hover { transform: translateY(-10px); border-color: var(--gold); }
-        .card-img { height: 220px; position: relative; overflow: hidden; }
+        .card:hover { transform: translateY(-10px); border-color: var(--gold); background: var(--card-hover); }
+        .card-img { height: 240px; position: relative; overflow: hidden; }
         .card-img img { width: 100%; height: 100%; transition: 0.5s; }
         .card:hover .card-img img { transform: scale(1.1); }
-        .card-body { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
-        .card-title { color: #fff; margin-bottom: 10px; font-size: 1.3rem; }
-        .card-desc { color: #ccc; font-size: 0.9rem; margin-bottom: 15px; flex-grow: 1; }
+        .card-body { padding: 25px; flex-grow: 1; display: flex; flex-direction: column; }
+        .card-title { color: #fff; margin-bottom: 15px; font-size: 1.5rem; font-weight: 700; }
+        .card-desc { color: #ccc; font-size: 0.95rem; margin-bottom: 20px; flex-grow: 1; line-height: 1.7; }
         
         /* --- HURGHADA SPECIAL CARD --- */
-        .hurghada-card { grid-column: 1 / -1; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=1200'); background-size: cover; border: 2px solid var(--gold); padding: 30px; border-radius: 20px; margin-bottom: 30px; }
-        .tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
-        .tier-box { background: rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); }
-        .tier-title { color: var(--gold); font-weight: bold; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 5px; }
-        .tier-list li { font-size: 0.9rem; color: #ddd; margin-bottom: 5px; list-style: none; display: flex; align-items: flex-start; gap: 8px; }
+        .hurghada-card { grid-column: 1 / -1; background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=1200'); background-size: cover; border: 2px solid var(--gold); padding: 40px; border-radius: 20px; margin-bottom: 40px; }
+        .tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 30px; }
+        .tier-box { background: rgba(255,255,255,0.08); padding: 20px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.1); transition: 0.3s; }
+        .tier-box:hover { background: rgba(255,255,255,0.12); border-color: var(--gold); }
+        .tier-title { color: var(--gold); font-weight: bold; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 10px; font-size: 1.2rem; display: flex; justify-content: space-between; align-items: center; }
+        .tier-list li { font-size: 0.95rem; color: #ddd; margin-bottom: 10px; list-style: none; display: flex; align-items: flex-start; gap: 10px; }
 
         /* --- WHATSAPP WIDGET --- */
         .wa-widget { position: fixed; bottom: 30px; left: 30px; z-index: 9999; font-family: 'Poppins', sans-serif; }
@@ -140,29 +166,34 @@
         .wa-main-btn:hover { transform: scale(1.1) rotate(10deg); }
 
         .wa-dropdown {
-            position: absolute; bottom: 80px; left: 0; width: 280px;
+            position: absolute; bottom: 80px; left: 0; width: 300px;
             background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(20px);
             border: 1px solid rgba(255,255,255,0.2); border-radius: 15px;
             padding: 10px; opacity: 0; visibility: hidden; transform: translateY(20px);
-            transition: 0.3s; max-height: 400px; overflow-y: auto;
+            transition: 0.3s; max-height: 450px; overflow-y: auto;
         }
         .wa-dropdown.show { opacity: 1; visibility: visible; transform: translateY(0); }
 
         .wa-item {
-            display: flex; align-items: center; gap: 12px; padding: 10px;
+            display: flex; align-items: center; gap: 12px; padding: 12px;
             border-radius: 10px; cursor: pointer; transition: 0.2s;
             border-bottom: 1px solid rgba(255,255,255,0.05); margin-bottom: 5px;
         }
         .wa-item:hover { background: rgba(255,255,255,0.15); }
-        .wa-img { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; }
-        .wa-info h5 { color: #fff; font-size: 0.9rem; margin-bottom: 2px; font-weight: 600; }
-        .wa-info p { color: var(--gold); font-size: 0.75rem; }
+        .wa-img { width: 50px; height: 50px; border-radius: 8px; object-fit: cover; }
+        .wa-info h5 { color: #fff; font-size: 1rem; margin-bottom: 2px; font-weight: 600; }
+        .wa-info p { color: var(--gold); font-size: 0.8rem; }
+
+        /* Footer */
+        footer { margin-top: 60px; padding: 40px 0; background: #000; text-align: center; border-top: 1px solid #333; }
+        .footer-logo { height: 50px; margin-bottom: 15px; }
 
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 { font-size: 2.2rem; }
             .nav-menu { display: none; }
             .wa-widget { bottom: 20px; left: 20px; }
+            .logo-img { height: 45px; }
         }
     </style>
 </head>
@@ -186,11 +217,15 @@
     <header>
         <div class="container">
             <nav>
-                <div class="logo">
-                    <i class="fas fa-sun" style="color:var(--gold)"></i> SUN ESCAPE <span>EGYPT</span>
-                </div>
+                <!-- Added the requested Logo Image -->
+                <a href="#">
+                    <img src="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314" 
+                         alt="Sun Escape Egypt Logo" class="logo-img">
+                </a>
+                
                 <ul class="nav-menu">
                     <li><a href="#home" class="nav-link" data-i18n="nav_home">الرئيسية</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">من نحن</a></li>
                     <li><a href="#tours" class="nav-link" data-i18n="nav_tours">الرحلات</a></li>
                     <li><a href="#hurghada" class="nav-link" data-i18n="nav_hurghada">الغردقة</a></li>
                 </ul>
@@ -201,7 +236,7 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-content">
-            <h1 data-i18n="hero_title">اكتشف جمال مصر والعالم</h1>
+            <h1 data-i18n="hero_title">سياحة ورحلات عالمية</h1>
             <div>
                 <span class="typing-text" id="typing-text"></span>
             </div>
@@ -210,155 +245,167 @@
         </div>
     </section>
 
+    <!-- New Section: Why Choose Us (More Content) -->
+    <section class="why-us" id="about">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-box">
+                    <i class="fas fa-globe-americas why-icon"></i>
+                    <h3 class="why-title" data-i18n="why_global">وجهات عالمية</h3>
+                    <p class="why-desc" data-i18n="why_global_desc">نغطي أجمل وجهات مصر والعالم من شرق آسيا إلى قلب أوروبا.</p>
+                </div>
+                <div class="why-box">
+                    <i class="fas fa-tags why-icon"></i>
+                    <h3 class="why-title" data-i18n="why_prices">أسعار تنافسية</h3>
+                    <p class="why-desc" data-i18n="why_prices_desc">نقدم أفضل العروض والأسعار التي تناسب ميزانيتك مع ضمان الجودة.</p>
+                </div>
+                <div class="why-box">
+                    <i class="fas fa-headset why-icon"></i>
+                    <h3 class="why-title" data-i18n="why_support">دعم متعدد اللغات</h3>
+                    <p class="why-desc" data-i18n="why_support_desc">فريقنا يتحدث لغتك لضمان تجربة سفر سلسة ومريحة.</p>
+                </div>
+                <div class="why-box">
+                    <i class="fas fa-star why-icon"></i>
+                    <h3 class="why-title" data-i18n="why_luxury">خدمة VIP</h3>
+                    <p class="why-desc" data-i18n="why_luxury_desc">اهتمام بالتفاصيل الصغيرة من بدء الرحلة حتى عودتك بسلام.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Tours Section -->
     <section class="container" id="tours">
-        <h2 style="text-align: center; margin: 40px 0; font-size: 2.5rem;" data-i18n="section_tours">باقات السفر المميزة</h2>
+        <h2 style="text-align: center; margin: 60px 0 40px; font-size: 2.5rem; color: #fff;" data-i18n="section_tours">باقات السفر المميزة</h2>
         
         <!-- Hurghada Special Card -->
         <div class="hurghada-card" id="hurghada">
-            <h3 style="color:var(--gold); font-size:1.8rem; margin-bottom:10px; text-align:center;" data-i18n="hurghada_title">🔥 رحلات البحر الأحمر – الغردقة 🔥</h3>
-            <p style="text-align:center; margin-bottom:20px;" data-i18n="hurghada_subtitle">برامج VIP، مميزة، واقتصادية تناسب الجميع.</p>
+            <h3 style="color:var(--gold); font-size:2rem; margin-bottom:15px; text-align:center;" data-i18n="hurghada_title">🔥 رحلات البحر الأحمر – الغردقة 🔥</h3>
+            <p style="text-align:center; margin-bottom:30px; font-size:1.1rem; color:#eee;" data-i18n="hurghada_subtitle">استمتع بسحر البحر الأحمر واختر من بين برامج VIP، المميزة، والاقتصادية.</p>
             <div class="tier-grid">
                 <div class="tier-box">
                     <div class="tier-title">VIP <i class="fas fa-star"></i></div>
                     <ul class="tier-list">
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> Sunrise 5 Stars</li>
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> All Inclusive</li>
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> Sea View</li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="vip_1">إقامة فاخرة في فنادق 5 نجوم</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="vip_2">خدمة All Inclusive شاملة</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="vip_3">إطلالات مباشرة على البحر</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="vip_4">استقبال خاص من المطار</span></li>
                     </ul>
                 </div>
                 <div class="tier-box">
                     <div class="tier-title">Premium <i class="fas fa-thumbs-up"></i></div>
                     <ul class="tier-list">
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> 4 Stars Hotels</li>
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> Great Value</li>
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> Near Beach</li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="prem_1">فنادق 4 نجوم وقرى سياحية</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="prem_2">قرب من مراكز الغوص والشاطئ</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="prem_3">توازن مثالي بين السعر والجودة</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="prem_4">وجبات إفطار يومية</span></li>
                     </ul>
                 </div>
                 <div class="tier-box">
                     <div class="tier-title">Budget <i class="fas fa-wallet"></i></div>
                     <ul class="tier-list">
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> Apartments</li>
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> Flexible</li>
-                        <li><i class="fas fa-check" style="color:var(--gold)"></i> Groups</li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="budg_1">شقق فندقية مفروشة للايجار</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="budg_2">مناسبة للعائلات والجروبات الكبيرة</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="budg_3">مرونة كاملة في المدة والموقع</span></li>
+                        <li><i class="fas fa-check" style="color:var(--gold)"></i> <span data-i18n="budg_4">تكلفة اقتصادية مع راحة تامة</span></li>
                     </ul>
                 </div>
             </div>
-            <div style="text-align:center; margin-top:20px;">
-                <button class="btn" onclick="book('hurghada')"><i class="fab fa-whatsapp"></i> <span data-i18n="book_now">احجز</span></button>
+            <div style="text-align:center; margin-top:30px;">
+                <button class="btn" onclick="book('hurghada')"><i class="fab fa-whatsapp"></i> <span data-i18n="book_now">احجز الآن</span></button>
             </div>
         </div>
 
         <div class="grid-container">
             <!-- Wadi Rayan -->
             <div class="card">
-                <div class="card-img"><img src="https://images.unsplash.com/photo-1545194445-dddb8f4487c6?q=80&w=800" alt="Wadi Rayan" loading="lazy"></div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1545194445-dddb8f4487c6?q=80&w=800" alt="Wadi Rayan Waterfalls" loading="lazy"></div>
                 <div class="card-body">
-                    <h3 class="card-title" data-i18n="wadi_title">الوادي الريان</h3>
-                    <p class="card-desc" data-i18n="wadi_desc">مغامرة في الشلالات والبحيرة السحرية مع مساء بدوي.</p>
+                    <h3 class="card-title" data-i18n="wadi_title">الوادي الريان (الفيوم)</h3>
+                    <p class="card-desc" data-i18n="wadi_desc_long">مغامرة فريدة في قلب الصحراء المصرية. استمتع بمشاهدة الشلالات الطبيعية والبحيرة السحرية، وأنهي يومك بتجربة بدوية ساحرة تحت النجوم مع الشاي والموسيقى.</p>
                     <button class="btn" style="margin-top:auto; width:100%; justify-content:center;" onclick="book('wadi')"><i class="fab fa-whatsapp"></i> <span data-i18n="book_now">احجز</span></button>
                 </div>
             </div>
 
             <!-- Alexandria -->
             <div class="card">
-                <div class="card-img"><img src="https://images.unsplash.com/photo-1569084758237-b43f6ab2e1d5?q=80&w=800" alt="Alexandria" loading="lazy"></div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1569084758237-b43f6ab2e1d5?q=80&w=800" alt="Alexandria Stanley Bridge" loading="lazy"></div>
                 <div class="card-body">
-                    <h3 class="card-title" data-i18n="alex_title">الإسكندرية</h3>
-                    <p class="card-desc" data-i18n="alex_desc">جولة بحرية على الكورنيش وجسر ستانلي.</p>
+                    <h3 class="card-title" data-i18n="alex_title">الإسكندرية (عروس البحر)</h3>
+                    <p class="card-desc" data-i18n="alex_desc_long">تنفس هواء البحر المتوسط. جولة شاملة تشمل زيارة قلعة قايتباي التاريخية، والمشى على الكورنيخ العريق، والاستمتاع بجمال جسر ستانلي ليلاً بإضائته الساحرة.</p>
                     <button class="btn" style="margin-top:auto; width:100%; justify-content:center;" onclick="book('alex')"><i class="fab fa-whatsapp"></i> <span data-i18n="book_now">احجز</span></button>
                 </div>
             </div>
 
             <!-- Dahab -->
             <div class="card">
-                <div class="card-img"><img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?q=80&w=800" alt="Dahab" loading="lazy"></div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?q=80&w=800" alt="Dahab Blue Hole" loading="lazy"></div>
                 <div class="card-body">
-                    <h3 class="card-title" data-i18n="dahab_title">دهب</h3>
-                    <p class="card-desc" data-i18n="dahab_desc">جمال البحر الأحمر، لاجون، بلو هول.</p>
+                    <h3 class="card-title" data-i18n="dahab_title">دهب (البحر الأحمر)</h3>
+                    <p class="card-desc" data-i18n="dahab_desc_long">الوجهة المثالية لمحبي الغوص والاسترخاء. استكشف "البلو هول" الشهير، واستمتع باللاجون الهادئ، واختتم رحلتك بجولة في دهب نايت لكافيهاتها وأجوائها البدوية.</p>
                     <button class="btn" style="margin-top:auto; width:100%; justify-content:center;" onclick="book('dahab')"><i class="fab fa-whatsapp"></i> <span data-i18n="book_now">احجز</span></button>
                 </div>
             </div>
 
             <!-- China -->
             <div class="card">
-                <div class="card-img"><img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?q=80&w=800" alt="China" loading="lazy"></div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?q=80&w=800" alt="Great Wall of China" loading="lazy"></div>
                 <div class="card-body">
-                    <h3 class="card-title" data-i18n="china_title">الصين</h3>
-                    <p class="card-desc" data-i18n="china_desc">اكتشف سور الصين العظيم والمدن العريقة.</p>
+                    <h3 class="card-title" data-i18n="china_title">الصين (التاريخ العريق)</h3>
+                    <p class="card-desc" data-i18n="china_desc_long">سافر عبر الزمن في الصين. امشِ على سور الصين العظيم، وتجول في المدينة المحرمة في بكين، واستمتع بمعالم شنغهاي الحديثة وأبراجها الشاهقة.</p>
                     <button class="btn" style="margin-top:auto; width:100%; justify-content:center;" onclick="book('china')"><i class="fab fa-whatsapp"></i> <span data-i18n="book_now">احجز</span></button>
                 </div>
             </div>
 
             <!-- Malaysia -->
             <div class="card">
-                <div class="card-img"><img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=800" alt="Malaysia" loading="lazy"></div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=800" alt="Malaysia Petronas Towers" loading="lazy"></div>
                 <div class="card-body">
-                    <h3 class="card-title" data-i18n="malay_title">ماليزيا</h3>
-                    <p class="card-desc" data-i18n="malay_desc">جمال الأبراج والطبيعة الاستوائية.</p>
+                    <h3 class="card-title" data-i18n="malay_title">ماليزيا (آسيا الحديثة)</h3>
+                    <p class="card-desc" data-i18n="malay_desc_long">تجربة فريدة تجمع بين الطبيعة الاستوائية والحضارة الحديثة. زيارة أبراج بتروناس التوأم، الاستمتاع بجزر لانكاو، وتجربة المطبخ الماليزي الشهير.</p>
                     <button class="btn" style="margin-top:auto; width:100%; justify-content:center;" onclick="book('malaysia')"><i class="fab fa-whatsapp"></i> <span data-i18n="book_now">احجز</span></button>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <img src="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314" 
+                 alt="Sun Escape Egypt Logo" class="footer-logo">
+            <p style="color: #fff; margin-bottom: 15px;">WhatsApp: 01229017566</p>
+            <div style="font-size: 0.8rem; opacity: 0.5; color: #ccc;">&copy; 2024 Sun Escape Egypt. All Rights Reserved.</p>
+        </div>
+    </footer>
+
     <!-- Advanced WhatsApp Widget -->
     <div class="wa-widget">
         <div class="wa-dropdown" id="waMenu">
             <div style="text-align:center; color:var(--gold); font-weight:bold; padding-bottom:5px; border-bottom:1px solid rgba(255,255,255,0.1); margin-bottom:5px;">Quick Booking</div>
             
-            <!-- Hurghada -->
             <div class="wa-item" onclick="book('hurghada')">
                 <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=100" class="wa-img">
-                <div class="wa-info">
-                    <h5>Hurghada (Red Sea)</h5>
-                    <p>VIP / Premium / Budget</p>
-                </div>
+                <div class="wa-info"><h5>Hurghada</h5><p>VIP / Budget</p></div>
             </div>
-
-            <!-- Wadi -->
             <div class="wa-item" onclick="book('wadi')">
                 <img src="https://images.unsplash.com/photo-1545194445-dddb8f4487c6?q=80&w=100" class="wa-img">
-                <div class="wa-info">
-                    <h5>Wadi El Rayan</h5>
-                    <p>Nature & Waterfalls</p>
-                </div>
+                <div class="wa-info"><h5>Wadi El Rayan</h5><p>Nature Trip</p></div>
             </div>
-
-            <!-- Alexandria -->
             <div class="wa-item" onclick="book('alex')">
                 <img src="https://images.unsplash.com/photo-1569084758237-b43f6ab2e1d5?q=80&w=100" class="wa-img">
-                <div class="wa-info">
-                    <h5>Alexandria</h5>
-                    <p>Sea & History</p>
-                </div>
+                <div class="wa-info"><h5>Alexandria</h5><p>Sea & History</p></div>
             </div>
-
-            <!-- Dahab -->
             <div class="wa-item" onclick="book('dahab')">
                 <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?q=80&w=100" class="wa-img">
-                <div class="wa-info">
-                    <h5>Dahab</h5>
-                    <p>Blue Hole & Safari</p>
-                </div>
+                <div class="wa-info"><h5>Dahab</h5><p>Diving & Safari</p></div>
             </div>
-
-            <!-- China -->
             <div class="wa-item" onclick="book('china')">
                 <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?q=80&w=100" class="wa-img">
-                <div class="wa-info">
-                    <h5>China</h5>
-                    <p>Great Wall Tour</p>
-                </div>
+                <div class="wa-info"><h5>China</h5><p>Great Wall</p></div>
             </div>
-
-            <!-- Malaysia -->
             <div class="wa-item" onclick="book('malaysia')">
                 <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=100" class="wa-img">
-                <div class="wa-info">
-                    <h5>Malaysia</h5>
-                    <p>Kuala Lumpur & Nature</p>
-                </div>
+                <div class="wa-info"><h5>Malaysia</h5><p>Tropical Tour</p></div>
             </div>
         </div>
         
@@ -372,21 +419,25 @@
         const phone = "201229017566";
         let currentLang = 'ar';
 
-        // --- TRANSLATIONS (Including WhatsApp Messages) ---
+        // --- TRANSLATIONS (Updated with Rich Content) ---
         const translations = {
             ar: {
-                nav_home: "الرئيسية", nav_tours: "الرحلات", nav_hurghada: "الغردقة",
-                hero_title: "اكتشف جمال مصر والعالم", cta_book: "احجز رحلتك الآن",
-                section_tours: "باقات السفر المميزة",
+                nav_home: "الرئيسية", nav_about: "من نحن", nav_tours: "الرحلات", nav_hurghada: "الغردقة",
+                hero_title: "سياحة ورحلات عالمية",
+                cta_book: "احجز رحلتك الآن",
+                section_tours: "استكشف باقاتنا المميزة",
                 hurghada_title: "🔥 رحلات البحر الأحمر – الغردقة 🔥",
-                hurghada_subtitle: "برامج VIP، مميزة، واقتصادية تناسب الجميع.",
-                wadi_title: "الوادي الريان", wadi_desc: "مغامرة في الشلالات والبحيرة السحرية.",
-                alex_title: "الإسكندرية", alex_desc: "جولة بحرية على الكورنيش وجسر ستانلي.",
-                dahab_title: "دهب", dahab_desc: "جمال البحر الأحمر، لاجون، بلو هول.",
-                china_title: "الصين", china_desc: "اكتشف سور الصين العظيم والمدن العريقة.",
-                malay_title: "ماليزيا", malay_desc: "جمال الأبراج والطبيعة الاستوائية.",
-                book_now: "احجز",
-                typing_words: ["جمال الغروب على البحر", "سحر الصحراء الذهبية", "رحلات الصين العريقة", "طبيعة ماليزيا الخلابة"],
+                hurghada_subtitle: "اختر تجربتك المثالية من بين باقات المتنوعة",
+                vip_1: "إقامة فاخرة في فنادق 5 نجوم", vip_2: "خدمة All Inclusive شاملة", vip_3: "إطلالات مباشرة على البحر", vip_4: "استقبال خاص من المطار",
+                prem_1: "فنادق 4 نجوم وقرى سياحية", prem_2: "قرب من مراكز الغوص والشاطئ", prem_3: "توازن مثالي بين السعر والجودة", prem_4: "وجبات إفطار يومية",
+                budg_1: "شقق فندقية مفروشة للايجار", budg_2: "مناسبة للعائلات والجروبات الكبيرة", budg_3: "مرونة كاملة في المدة والموقع", budg_4: "تكلفة اقتصادية مع راحة تامة",
+                wadi_title: "الوادي الريان (الفيوم)", wadi_desc_long: "مغامرة فريدة في قلب الصحراء المصرية. استمتع بمشاهدة الشلالات والبحيرة السحرية مع مساء بدوي.",
+                alex_title: "الإسكندرية (عروس البحر)", alex_desc_long: "جولة تشمل قلعة قايتباي، الكورنيخ، وجسر ستانلي ليلاً.",
+                dahab_title: "دهب (البحر الأحمر)", dahab_desc_long: "الوجهة المثالية للغوص. استكشف البلو هول واللاجون ودهب نايت.",
+                china_title: "الصين (التاريخ العريق)", china_desc_long: "امشِ على سور الصين العظيم، وتجول في المدينة المحرمة، واستمتع بشنغهاي.",
+                malay_title: "ماليزيا (آسيا الحديثة)", malay_desc_long: "جمال أبراج بتروناس، جزر لانكاو، والطبيعة الاستوائية.",
+                book_now: "احجز الآن",
+                typing_words: ["اكتشف سحر الحضارة", "استمتع بشواطئ البحر الأحمر", "رحلات إلى الصين وماليزيا", "تجارب لا تُنسى"],
                 wa: {
                     hurghada: "مرحباً، أريد الاستفسار عن باقات الغردقة (VIP، مميز، اقتصادي).",
                     wadi: "مرحباً، أريد حجز رحلة الوادي الريان.",
@@ -394,73 +445,101 @@
                     dahab: "مرحباً، أريد حجز رحلة دهب.",
                     china: "مرحباً، مهتم برحلات السياحة في الصين.",
                     malaysia: "مرحباً، مهتم برحلات السياحة في ماليزيا."
-                }
+                },
+                why_global: "وجهات عالمية", why_global_desc: "نغطي أجمل وجهات مصر والعالم.",
+                why_prices: "أسعار تنافسية", why_prices_desc: "نقدم أفضل العروض والأسعار.",
+                why_support: "دعم متعدد اللغات", why_support_desc: "فريقنا يتحدث لغتك.",
+                why_luxury: "خدمة VIP", why_luxury_desc: "اهتمام بالتفاصيل الصغيرة."
             },
             en: {
-                nav_home: "Home", nav_tours: "Tours", nav_hurghada: "Hurghada",
-                hero_title: "Discover Egypt & The World", cta_book: "Book Your Trip Now",
-                section_tours: "Premium Travel Packages",
+                nav_home: "Home", nav_about: "About", nav_tours: "Tours", nav_hurghada: "Hurghada",
+                hero_title: "World Tourism & Trips",
+                cta_book: "Book Your Trip Now",
+                section_tours: "Discover Our Premium Packages",
                 hurghada_title: "🔥 Red Sea Trips – Hurghada 🔥",
-                hurghada_subtitle: "VIP, Premium, and Budget packages available.",
-                wadi_title: "Wadi El Rayan", wadi_desc: "Adventure in waterfalls and magic lake.",
-                alex_title: "Alexandria", alex_desc: "Sea tour on the Corniche and Stanley Bridge.",
-                dahab_title: "Dahab", dahab_desc: "Red Sea beauty, Lagoon, Blue Hole.",
-                china_title: "China", china_desc: "Discover the Great Wall and ancient cities.",
-                malay_title: "Malaysia", malay_desc: "Beautiful towers and tropical nature.",
-                book_now: "Book",
-                typing_words: ["Beautiful Sunsets", "Golden Desert Magic", "Ancient China", "Tropical Malaysia"],
+                hurghada_subtitle: "Choose your perfect experience from our diverse packages",
+                vip_1: "Luxury stay in 5-Star Hotels", vip_2: "All Inclusive service", vip_3: "Direct sea view", vip_4: "Private airport pickup",
+                prem_1: "4-Star Hotels & Resorts", prem_2: "Close to diving centers", prem_3: "Great value for money", prem_4: "Daily breakfast included",
+                budg_1: "Furnished apartments for rent", budg_2: "Ideal for families & groups", budg_3: "Flexible duration & location", budg_4: "Economical cost with comfort",
+                wadi_title: "Wadi El Rayan (Fayoum)", wadi_desc_long: "A unique adventure in the Egyptian desert. Enjoy waterfalls, magic lake, and Bedouin nights.",
+                alex_title: "Alexandria (Bride of the Sea)", alex_desc_long: "Tour including Qaitbay Citadel, the Corniche, and Stanley Bridge at night.",
+                dahab_title: "Dahab (Red Sea)", dahab_desc_long: "The perfect destination for diving. Explore Blue Hole, Lagoon, and Dahab Night.",
+                china_title: "China (Ancient History)", china_desc_long: "Walk the Great Wall, tour the Forbidden City, and enjoy modern Shanghai.",
+                malay_title: "Malaysia (Modern Asia)", malay_desc_long: "Petronas Towers, Langkawi Islands, and tropical nature.",
+                book_now: "Book Now",
+                typing_words: ["Discover Ancient History", "Red Sea Beaches", "China & Malaysia Trips", "Unforgettable Experiences"],
                 wa: {
-                    hurghada: "Hello, I am interested in Hurghada Red Sea trips (VIP/Premium/Budget).",
+                    hurghada: "Hello, I am interested in Hurghada trips (VIP/Premium/Budget).",
                     wadi: "Hello, I want to book Wadi El Rayan trip.",
                     alex: "Hello, I want to book Alexandria trip.",
                     dahab: "Hello, I want to book Dahab trip.",
                     china: "Hello, I am interested in China tours.",
                     malaysia: "Hello, I am interested in Malaysia tours."
-                }
+                },
+                why_global: "Global Destinations", why_global_desc: "Covering the best of Egypt and the world.",
+                why_prices: "Competitive Prices", why_prices_desc: "Best offers and prices guaranteed.",
+                why_support: "Multi-language Support", why_support_desc: "Our team speaks your language.",
+                why_luxury: "VIP Service", why_luxury_desc: "Attention to every detail."
             },
             fr: {
-                nav_home: "Accueil", nav_tours: "Circuits", nav_hurghada: "Hurghada",
-                hero_title: "Découvrez l'Égypte et le Monde", cta_book: "Réservez maintenant",
-                section_tours: "Forfaits Premium",
+                nav_home: "Accueil", nav_about: "À propos", nav_tours: "Circuits", nav_hurghada: "Hurghada",
+                hero_title: "Tourisme Mondial",
+                cta_book: "Réservez maintenant",
+                section_tours: "Découvrez nos forfaits",
                 hurghada_title: "🔥 Mer Rouge – Hurghada 🔥",
-                hurghada_subtitle: "Forfaits VIP, Premium et Économique.",
-                wadi_title: "Wadi El Rayan", wadi_desc: "Aventure dans les chutes d'eau.",
-                alex_title: "Alexandrie", alex_desc: "Visite de la Corniche et du pont Stanley.",
-                dahab_title: "Dahab", dahab_desc: "Beauté de la mer Rouge, Lagon.",
-                china_title: "Chine", china_desc: "Découvrez la Grande Muraille.",
-                malay_title: "Malaisie", malay_desc: "Tours et nature tropicale.",
+                hurghada_subtitle: "Choisissez votre expérience idéale",
+                vip_1: "Séjour luxe 5 étoiles", vip_2: "Service All Inclusive", vip_3: "Vue sur la mer", vip_4: "Transfert privé aéroport",
+                prem_1: "Hôtels 4 étoiles", prem_2: "Proche des centres de plongée", prem_3: "Excellent rapport qualité-prix", prem_4: "Petit-déjeuner inclus",
+                budg_1: "Appartements meublés", budg_2: "Idéal pour familles et groupes", budg_3: "Flexible en durée et lieu", budg_4: "Coût économique confortable",
+                wadi_title: "Wadi El Rayan", wadi_desc_long: "Aventure dans le désert égyptien. Chutes d'eau et nuit bédouine.",
+                alex_title: "Alexandrie", alex_desc_long: "Citadelle de Qaitbay, Corniche et pont Stanley la nuit.",
+                dahab_title: "Dahab", dahab_desc_long: "Destination plongée. Blue Hole, Lagon et Dahab Night.",
+                china_title: "Chine", china_desc_long: "Grande Muraille, Cité Interdite et Shanghai moderne.",
+                malay_title: "Malaisie", malay_desc_long: "Tours Petronas, îles de Langkawi et nature tropicale.",
                 book_now: "Réserver",
-                typing_words: ["Couchers de soleil", "Désert doré", "Chine ancienne", "Nature tropicale"],
+                typing_words: ["Histoire Ancienne", "Plages de la Mer Rouge", "Chine & Malaisie", "Explications Inoubliables"],
                 wa: {
-                    hurghada: "Bonjour, je m'intéresse aux voyages à Hurghada (VIP/Premium/Budget).",
+                    hurghada: "Bonjour, je m'intéresse aux voyages à Hurghada.",
                     wadi: "Bonjour, je souhaite réserver Wadi El Rayan.",
                     alex: "Bonjour, je souhaite réserver Alexandrie.",
                     dahab: "Bonjour, je souhaite réserver Dahab.",
-                    china: "Bonjour, je suis intéressé par les circuits en Chine.",
-                    malaysia: "Bonjour, je suis intéressé par les circuits en Malaisie."
-                }
+                    china: "Bonjour, je suis intéressé par la Chine.",
+                    malaysia: "Bonjour, je suis intéressé par la Malaisie."
+                },
+                why_global: "Destinations Mondiales", why_global_desc: "Le meilleur de l'Égypte et du monde.",
+                why_prices: "Prix Compétitifs", why_prices_desc: "Meilleures offres garanties.",
+                why_support: "Support Multilingue", why_support_desc: "Notre équipe parle votre langue.",
+                why_luxury: "Service VIP", why_luxury_desc: "Attention aux détails."
             },
             de: {
-                nav_home: "Startseite", nav_tours: "Touren", nav_hurghada: "Hurghada",
-                hero_title: "Entdecken Sie Ägypten und die Welt", cta_book: "Jetzt buchen",
-                section_tours: "Premium-Reisepakete",
+                nav_home: "Startseite", nav_about: "Über uns", nav_tours: "Touren", nav_hurghada: "Hurghada",
+                hero_title: "Weltweiter Tourismus",
+                cta_book: "Jetzt buchen",
+                section_tours: "Entdecken Sie unsere Pakete",
                 hurghada_title: "🔥 Rotes Meer – Hurghada 🔥",
-                hurghada_subtitle: "VIP-, Premium- und Budget-Pakete verfügbar.",
-                wadi_title: "Wadi El Rayan", wadi_desc: "Abenteuer an den Wasserfällen.",
-                alex_title: "Alexandrien", alex_desc: "Tour entlang der Corniche und der Stanley-Brücke.",
-                dahab_title: "Dahab", dahab_desc: "Schönheit des Roten Meeres, Lagune.",
-                china_title: "China", china_desc: "Entdecken Sie die Chinesische Mauer.",
-                malay_title: "Malaysia", malay_desc: "Türme und tropische Natur.",
+                hurghada_subtitle: "Wählen Sie Ihr perfektes Erlebnis",
+                vip_1: "Luxusaufenthalt 5 Sterne", vip_2: "All Inclusive Service", vip_3: "Meerblick", vip_4: "Privater Flughafentransfer",
+                prem_1: "4-Sterne-Hotels", prem_2: "Nahe Tauchzentren", prem_3: "Gutes Preis-Leistungs-Verhältnis", prem_4: "Frühstück inklusive",
+                budg_1: "Möblierte Apartments", budg_2: "Ideal für Familien und Gruppen", budg_3: "Flexibel in Dauer und Ort", budg_4: "Wirtschaftlich und komfortabel",
+                wadi_title: "Wadi El Rayan", wadi_desc_long: "Abenteuer in der ägyptischen Wüste. Wasserfälle und Beduinennacht.",
+                alex_title: "Alexandrien", alex_desc_long: "Zitadelle von Qaitbay, Corniche und Stanley-Brücke bei Nacht.",
+                dahab_title: "Dahab", dahab_desc_long: "Tauchziel. Blue Hole, Lagune und Dahab Night.",
+                china_title: "China", china_desc_long: "Chinesische Mauer, Verbotene Stadt und modernes Shanghai.",
+                malay_title: "Malaysia", malay_desc_long: "Petronas Towers, Langkawi-Inseln und tropische Natur.",
                 book_now: "Buchen",
-                typing_words: ["Sonnenuntergänge", "Goldene Wüste", "Altes China", "Tropische Natur"],
+                typing_words: ["Antike Geschichte", "Rotes Meer Strände", "China & Malaysia", "Unvergessliche Erlebnisse"],
                 wa: {
-                    hurghada: "Hallo, ich interessiere mich für Hurghada-Reisen (VIP/Premium/Budget).",
+                    hurghada: "Hallo, ich interessiere mich für Hurghada-Reisen.",
                     wadi: "Hallo, ich möchte Wadi El Rayan buchen.",
                     alex: "Hallo, ich möchte Alexandrien buchen.",
                     dahab: "Hallo, ich möchte Dahab buchen.",
                     china: "Hallo, ich interessiere mich für China-Reisen.",
                     malaysia: "Hallo, ich interessiere mich für Malaysia-Reisen."
-                }
+                },
+                why_global: "Globale Ziele", why_global_desc: "Das Beste aus Ägypten und der Welt.",
+                why_prices: "Wettbewerbsfähige Preise", why_prices_desc: "Beste Angebote garantiert.",
+                why_support: "Mehrsprachiger Support", why_support_desc: "Unser Team spricht Ihre Sprache.",
+                why_luxury: "VIP-Service", why_luxury_desc: "Aufmerksamkeit für Details."
             }
         };
 
@@ -502,24 +581,15 @@
             type();
         }
 
-        // --- WHATSAPP LOGIC (Multi-language) ---
-        function toggleWa() {
-            document.getElementById('waMenu').classList.toggle('show');
-        }
-
+        // --- WHATSAPP LOGIC ---
+        function toggleWa() { document.getElementById('waMenu').classList.toggle('show'); }
         function book(tripType) {
-            // Get message based on CURRENT language
             const message = translations[currentLang].wa[tripType] || "Hello, I want to book a trip.";
             const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
             window.open(url, '_blank');
-            document.getElementById('waMenu').classList.remove('show'); // Close menu after click
+            document.getElementById('waMenu').classList.remove('show');
         }
-
-        // Close menu if clicked outside
-        document.addEventListener('click', (e) => {
-            const widget = document.querySelector('.wa-widget');
-            if (!widget.contains(e.target)) document.getElementById('waMenu').classList.remove('show');
-        });
+        document.addEventListener('click', (e) => { if (!document.querySelector('.wa-widget').contains(e.target)) document.getElementById('waMenu').classList.remove('show'); });
 
         // --- INIT ---
         document.addEventListener('DOMContentLoaded', () => {

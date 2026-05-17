@@ -10,25 +10,49 @@
   "theme_color": "#D4AF37",
   "icons": [
     {
-      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "src": "https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "src": "https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
+    },
+    {
+      "src": "https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
     }
   ],
   "categories": ["travel", "tourism"],
   "screenshots": [
     {
-      "src": "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=540",
+      "src": "https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314",
       "sizes": "540x720",
-      "type": "image/jpeg",
+      "type": "image/png",
       "form_factor": "narrow"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=1080",
+      "sizes": "1080x720",
+      "type": "image/jpeg",
+      "form_factor": "wide"
     }
   ]
 }

@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+Allow: *.html
+Allow: *.css
+Allow: *.js
+Allow: *.jpg
+Allow: *.jpeg
+Allow: *.png
+Allow: *.gif
+Allow: *.webp
+Allow: *.svg
+
+Disallow: /private/
+Disallow: /admin/
+Disallow: /temp/
+
+Sitemap: https://sunescape-egypt.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 0
+
+# Google-specific
+User-agent: Googlebot
+Allow: /
+
+# Bing-specific
+User-agent: Bingbot
+Allow: /

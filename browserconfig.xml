@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+    <msapplication>
+        <tile>
+            <square150x150logo src="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314"/>
+            <TileColor>#D4AF37</TileColor>
+        </tile>
+        <notification>
+            <polling-uri src="https://www.example.com/config/notifications.xml" frequency="30" />
+            <polling-uri2 src="https://www.example.com/config/notifications2.xml" frequency="60" />
+            <polling-uri3 src="https://www.example.com/config/notifications3.xml" frequency="210" />
+            <polling-uri4 src="https://www.example.com/config/notifications4.xml" frequency="440" />
+            <polling-uri5 src="https://www.example.com/config/notifications5.xml" frequency="1440" />
+        </notification>
+    </msapplication>
+</browserconfig>

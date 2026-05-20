@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Travel Articles | Sun Escape Egypt</title>
+    <meta name="description" content="Comprehensive articles about top travel destinations: Alexandria, Hurghada, Ain Sokhna, Arish, Sinai, Fayoum, China, and Malaysia. Book your trip with Sun Escape Egypt.">
+    <meta name="keywords" content="travel articles, Egypt tours, international trips, Alexandria, Hurghada, Sinai, China, Malaysia">
+    <meta name="author" content="Sun Escape Egypt">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --bg-dark: #0f172a;
+            --text-light: #ffffff;
+            --whatsapp: #25D366;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        header {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 0;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .nav-menu { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+        .nav-link { color: #fff; font-weight: 600; transition: 0.3s; }
+        .nav-link:hover, .nav-link.active { color: var(--gold); }
+        .logo-img { height: 48px; width: auto; }
+        [dir="rtl"] .logo-img { margin-left: 12px; }
+        [dir="ltr"] .logo-img { margin-right: 12px; }
+
+        .logo { font-size: 1.3rem; font-weight: 800; color: var(--gold); }
+
+        .breadcrumb {
+            margin-top: 80px;
+            padding: 20px 0;
+            font-size: 0.9rem;
+            color: #999;
+        }
+
+        .page-header {
+            padding: 40px 0 20px;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: var(--gold);
+        }
+
+        .page-subtitle {
+            font-size: 1.1rem;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            padding: 40px 0;
+        }
+
+        .article-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.4s;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .article-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        .article-card-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .article-card:hover .article-card-image {
+            transform: scale(1.05);
+        }
+
+        .article-card-body {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .article-card-category {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--gold);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+            width: fit-content;
+        }
+
+        .article-card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .article-card-description {
+            font-size: 0.95rem;
+            color: #ccc;
+            margin-bottom: 20px;
+            flex-grow: 1;
+            line-height: 1.6;
+        }
+
+        .article-card-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.85rem;
+            color: #999;
+            margin-bottom: 15px;
+        }
+
+        .article-card-link {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--gold), #F3E5AB);
+            color: #000;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .article-card-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .category-filter {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .filter-btn {
+            padding: 10px 18px;
+            border-radius: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: transparent;
+            color: #fff;
+            cursor: pointer;
+            transition: 0.3s;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--gold);
+            color: #000;
+            border-color: var(--gold);
+        }
+
+        .lang-selector {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            z-index: 1001;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(5px);
+            padding: 8px;
+            border-radius: 30px;
+            display: flex;
+            gap: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .lang-btn {
+            background: transparent;
+            color: #fff;
+            border: none;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .lang-btn:hover,
+        .lang-btn.active {
+            background: var(--gold);
+            color: #000;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 30px 0;
+            background: #000;
+            border-top: 1px solid #333;
+            text-align: center;
+            color: #999;
+        }
+
+        @media (max-width: 768px) {
+            .articles-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-title {
+                font-size: 1.8rem;
+            }
+
+            .lang-selector {
+                right: 10px;
+                top: 70px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Language Selector -->
+    <div class="lang-selector">
+        <button class="lang-btn" onclick="changeLang(event, 'ar')">العربية</button>
+        <button class="lang-btn active" onclick="changeLang(event, 'en')">English</button>
+        <button class="lang-btn" onclick="changeLang(event, 'fr')">Français</button>
+        <button class="lang-btn" onclick="changeLang(event, 'de')">Deutsch</button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo">
+                    <img src="https://z-cdn-media.chatglm.cn/files/2cad6afc-89dc-41d7-8c39-8b923db14da0.png?auth_key=1878969099-f10420ff4ea94384b90d401ea38b34cf-0-99fa6b0856cca215b98eb5a45830c314" alt="Sun Escape Egypt" class="logo-img">
+                    Sun Escape Egypt
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="articles-en.html" class="nav-link active">Articles</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a> / Travel Articles
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <h1 class="page-title">📝 Travel Articles</h1>
+            <p class="page-subtitle">Discover the best tourist destinations and exclusive tips from Sun Escape Egypt experts</p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="category-filter">
+            <button class="filter-btn active" onclick="filterArticles('all', event)">All Articles</button>
+            <button class="filter-btn" onclick="filterArticles('egypt', event)">Egypt Tours</button>
+            <button class="filter-btn" onclick="filterArticles('international', event)">International</button>
+        </div>
+
+        <!-- Articles Grid -->
+        <div class="articles-grid">
+            <!-- 1. Alexandria -->
+            <article class="article-card" data-category="egypt">
+                <img src="../assets/images/alexandria.jpg" 
+                     alt="Alexandria city and Mediterranean Sea" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🏖️ Egypt Tour</span>
+                    <h2 class="article-card-title">Alexandria: Bride of Mediterranean</h2>
+                    <p class="article-card-description">Explore Alexandria's beauty with Qaitbay Citadel, Library, and magnificent beaches. Full day tour from 500 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> May 18, 2026</span>
+                        <span><i class="fas fa-clock"></i> 8 mins</span>
+                    </div>
+                    <a href="en/alexandria.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+
+            <!-- 2. Hurghada -->
+            <article class="article-card" data-category="egypt">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=500&h=280&fit=crop" 
+                     alt="Hurghada Beach and Coral Reefs" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🏖️ Egypt Tour</span>
+                    <h2 class="article-card-title">Hurghada: Diving Paradise</h2>
+                    <p class="article-card-description">Discover the world's most beautiful coral reefs and colorful fish. 3 days/2 nights from 2200 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> Coming Soon</span>
+                        <span><i class="fas fa-clock"></i> 10 mins</span>
+                    </div>
+                    <a href="en/hurghada.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+
+            <!-- 3. Ain Sokhna -->
+            <article class="article-card" data-category="egypt">
+                <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=500&h=280&fit=crop" 
+                     alt="Ain Sokhna Beach and Resorts" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🏖️ Egypt Tour</span>
+                    <h2 class="article-card-title">Ain Sokhna: Nearest Beach to Cairo</h2>
+                    <p class="article-card-description">Quick escape just 1.5 hours from Cairo. Full day tour from 650 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> Coming Soon</span>
+                        <span><i class="fas fa-clock"></i> 7 mins</span>
+                    </div>
+                    <a href="en/ain-sokhna.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+
+            <!-- 4. Arish -->
+            <article class="article-card" data-category="egypt">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=500&h=280&fit=crop" 
+                     alt="Arish Mediterranean Beach" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🏖️ Egypt Tour</span>
+                    <h2 class="article-card-title">Arish: Pearl of North Sinai</h2>
+                    <p class="article-card-description">Quiet seaside town with pristine sandy beaches. 2 days/1 night from 1500 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> Coming Soon</span>
+                        <span><i class="fas fa-clock"></i> 9 mins</span>
+                    </div>
+                    <a href="en/arish.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+
+            <!-- 5. Sinai -->
+            <article class="article-card" data-category="egypt">
+                <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=500&h=280&fit=crop" 
+                     alt="Mount Sinai and Saint Catherine Monastery" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🏔️ Egypt Tour</span>
+                    <h2 class="article-card-title">Sinai: Land of Glory & Adventure</h2>
+                    <p class="article-card-description">Mount Sinai, Saint Catherine Monastery, and Dahab. 3 days package from 2800 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> Coming Soon</span>
+                        <span><i class="fas fa-clock"></i> 11 mins</span>
+                    </div>
+                    <a href="en/sinai.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+
+            <!-- 6. Wadi El Rayan -->
+            <article class="article-card" data-category="egypt">
+                <img src="../assets/images/wadi-rayan.jpg" 
+                     alt="Wadi Rayan Waterfalls and Lakes" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🏜️ Egypt Tour</span>
+                    <h2 class="article-card-title">Wadi Rayan & Fayoum: Waterfalls & Magic</h2>
+                    <p class="article-card-description">Unique waterfalls, serene lakes, and Bedouin evening. Full day tour from 350 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> Coming Soon</span>
+                        <span><i class="fas fa-clock"></i> 9 mins</span>
+                    </div>
+                    <a href="en/wadi-rayan.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+
+            <!-- 7. China -->
+            <article class="article-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?q=80&w=500&h=280&fit=crop" 
+                     alt="Great Wall of China and Forbidden City" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🌏 International Tour</span>
+                    <h2 class="article-card-title">China: Land of Civilization</h2>
+                    <p class="article-card-description">Great Wall, Forbidden City, Terracotta Army. 8 days package from 37,500 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> Coming Soon</span>
+                        <span><i class="fas fa-clock"></i> 12 mins</span>
+                    </div>
+                    <a href="en/china.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+
+            <!-- 8. Malaysia -->
+            <article class="article-card" data-category="international">
+                <img src="../assets/images/malaysia.jpg" 
+                     alt="Kuala Lumpur Petronas Towers and Malaysia" class="article-card-image">
+                <div class="article-card-body">
+                    <span class="article-card-category">🌴 International Tour</span>
+                    <h2 class="article-card-title">Malaysia: Tropical Paradise</h2>
+                    <p class="article-card-description">Kuala Lumpur, Langkawi, Cameron Highlands. 7 days package from 29,500 EGP.</p>
+                    <div class="article-card-meta">
+                        <span><i class="fas fa-calendar"></i> Coming Soon</span>
+                        <span><i class="fas fa-clock"></i> 11 mins</span>
+                    </div>
+                    <a href="en/malaysia.html" class="article-card-link">Read Article</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Sun Escape Egypt. All Rights Reserved. | <a href="../index.html" style="color: var(--gold);">Home</a></p>
+        </div>
+    </footer>
+
+    <script>
+        function filterArticles(category, event) {
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            if (event && event.target) event.target.classList.add('active');
+
+            const articles = document.querySelectorAll('.article-card');
+            articles.forEach(article => {
+                if (category === 'all') {
+                    article.style.display = 'flex';
+                } else if (article.dataset.category === category) {
+                    article.style.display = 'flex';
+                } else {
+                    article.style.display = 'none';
+                }
+            });
+        }
+
+        function changeLang(event, lang) {
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            if (event && event.target) event.target.classList.add('active');
+
+            const langMap = {
+                'ar': 'articles-ar.html',
+                'en': 'articles-en.html',
+                'fr': 'articles-fr.html',
+                'de': 'articles-de.html'
+            };
+            window.location.href = langMap[lang];
+        }
+    </script>
+</body>
+</html>
